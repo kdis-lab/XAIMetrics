@@ -1,161 +1,122 @@
+# experiments\experiment.py
 import argparse
-import random
-from pathlib import Path
-from typing import Any
-
-import numpy as np
 import pandas as pd
-import torch
 
-import xai_metrics.explainers as explainers_pkg
-from xai_metrics.base import ExplainerContext, build_explainers_from_config
-from xai_metrics.config import ConfigController
-from xai_metrics.explainers import autodiscover_explainers
-from xai_metrics.runner import run_evaluation
+from pipeline import settings
+from pipeline.data import load_split, save_split
+from pipeline.models import load_model, model_path, save_model
+from pipeline.reproducibility import set_seed
+from pipeline.sampling import select_background, select_batch
 
-
-CONFIG_PATH = Path("xai_metrics/config.yaml")
-DATASETS_DIR = Path("experiments/datasets")
-MODELS_DIR = Path("experiments/models")
-ATTRIBUTIONS_DIR = Path("experiments/attributions")
-REPORTS_DIR = Path("experiments/results/reports")
+EXPLAINERS = {"lime": "LIME", "shap": "SHAP", "breakdown": "BreakDown", "maple": "MAPLE"}
 
 
-def set_seed(seed: int) -> None:
-    random.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
+def run_optuna(dataset, seed, overwrite):
+    from pipeline.tuning import best_params_path, tune_model
 
-    if torch.cuda.is_available():
-        torch.cuda.manual_seed_all(seed)
+    X_train, y_train = load_split(dataset, "train")
+    X_val, y_val = load_split(dataset, "val")
 
-    torch.use_deterministic_algorithms(True, warn_only=True)
-    torch.backends.cudnn.benchmark = False
-    torch.backends.cudnn.deterministic = True
-
-
-def load_config(config_path: Path, device: str | None) -> dict[str, Any]:
-    controller = ConfigController(config=config_path)
-    config = dict(controller.config)
-    context = dict(config.get("context") or {})
-
-    context["datasets_dir"] = str(DATASETS_DIR)
-    context["models_dir"] = str(MODELS_DIR)
-    context["attributions_dir"] = str(ATTRIBUTIONS_DIR)
-
-    if device is not None:
-        context["device"] = device
-
-    config["context"] = context
-    return config
+    for model_name in settings.MODELS:
+        print(f"\n----- {model_name} -----")
+        study = tune_model(dataset, model_name, X_train, y_train, X_val, y_val,
+                           n_trials=settings.N_TRIALS, seed=seed, fresh=overwrite)
+        print(f"Mejor F1 validación: {study.best_value:.6f} | {study.best_params}")
 
 
-def build_explain_funcs(config: dict[str, Any]) -> dict[str, dict[str, Any]]:
-    autodiscover_explainers(explainers_pkg)
+def run_train(dataset, seed, overwrite):
+    from pipeline.training import METRIC_COLUMNS, train_final_model
 
-    controller = ConfigController(config=config)
-    explain_funcs = {}
+    outputs = {m: model_path(dataset, m, seed) for m in settings.MODELS}
+    metrics_path = settings.TRAINING_DIR / f"{dataset}_model_metrics.csv"
+    metrics_path.parent.mkdir(parents=True, exist_ok=True)
 
-    for ctx_cfg in controller._iter_explainer_context_configs():
-        dataset_name = ctx_cfg["dataset_name"]
+    splits = {split: load_split(dataset, split) for split in ("train", "val", "test")}
+    rows = []
 
-        if dataset_name in explain_funcs:
-            continue
+    for model_name in settings.MODELS:
+        print(f"\n----- {model_name} -----")
+        detector, row = train_final_model(dataset, model_name, splits, seed)
+        print(f"Modelo guardado en: {save_model(detector, outputs[model_name])}")
 
-        X_background = pd.read_csv(ctx_cfg["X_background_path"], index_col=0)
-        y_background = None
+        rows.append(row)
+        pd.DataFrame(rows, columns=METRIC_COLUMNS).to_csv(metrics_path, index=False)
 
-        if "y_background_path" in ctx_cfg:
-            y_background = pd.read_csv(
-                ctx_cfg["y_background_path"],
-                index_col=0,
-            ).iloc[:, 0]
-
-        explainer_context = ExplainerContext(
-            X_background=X_background,
-            y_background=y_background,
-            device=ctx_cfg.get("device"),
-        )
-
-        explainers = build_explainers_from_config(
-            controller.get_explainers_config(),
-            explainer_context,
-        )
-
-        explain_funcs[dataset_name] = {
-            explainer.NAME: explainer.as_explain_func()
-            for explainer in explainers
-        }
-
-    return explain_funcs
+    print(pd.DataFrame(rows, columns=METRIC_COLUMNS).to_string(index=False))
 
 
-def run_eval(config_path: Path, output_dir: Path, seed: int, device: str | None) -> None:
-    set_seed(seed)
+def run_background(dataset, seed, overwrite):
+    X_train, y_train = load_split(dataset, "train")
+    X_bg, y_bg = select_background(X_train, y_train, settings.BACKGROUND_SIZE, seed)
+    X_path, _ = save_split(X_bg, y_bg, dataset, "background")
 
-    config = load_config(
-        config_path=config_path,
-        device=device,
-    )
+    print(f"{len(X_bg)} observaciones {y_bg.value_counts().to_dict()} -> {X_path.parent}")
+
+
+def run_batch(dataset, seed, overwrite):
+    model_files = sorted((settings.MODELS_DIR / dataset).glob("*/*.pkl"))
+    models = {path.stem: load_model(path) for path in model_files}
+
+    X_test, y_test = load_split(dataset, "test")
+    X_batch, y_batch, summary = select_batch(models, X_test, y_test, settings.BATCH_PER_GROUP, seed)
+
+    for name, groups in summary.items():
+        print(name, {group: len(obs) for group, obs in groups.items()})
+
+    X_path, _ = save_split(X_batch, y_batch, dataset, "batch")
+    print(f"{len(X_batch)} observaciones -> {X_path.parent}")
+
+
+def run_explainer(explainer):
+    from pipeline.xai import generate_attributions, load_experiment_config
+
+    config = load_experiment_config(settings.CONFIG_PATH)
+    result = generate_attributions(config, explainer, settings.ATTRIBUTIONS_DIR)
+    print(result["attribution_paths"])
+
+
+def run_eval():
+    from pipeline.xai import build_explain_funcs, evaluate_attributions, load_experiment_config
+
+    config = load_experiment_config(settings.CONFIG_PATH)
     explain_funcs = build_explain_funcs(config)
-
-    print("Running evaluation")
-    print(f"  Config      : {config_path}")
-    print(f"  Output dir  : {output_dir}")
-    print(f"  Seed        : {seed}")
-    print(f"  Device      : {config['context'].get('device')}")
-    print(f"  Datasets    : {sorted(explain_funcs)}")
-
-    results = run_evaluation(
-        config=config,
-        explain_funcs=explain_funcs,
-        report_output_dir=output_dir,
-    )
-
-    print("Evaluation finished")
-    print(f"  Contexts    : {len(results['contexts'])}")
-    print(f"  Reports     : {results['report_paths']}")
+    results = evaluate_attributions(config, explain_funcs, settings.REPORTS_DIR)
+    print(results["report_paths"])
 
 
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(
-        description="Run the XAI metric evaluation experiment."
-    )
-    parser.add_argument(
-        "--config",
-        type=Path,
-        default=CONFIG_PATH,
-        help="Path to the YAML config.",
-    )
-    parser.add_argument(
-        "--output-dir",
-        type=Path,
-        default=REPORTS_DIR,
-        help="Directory where reports are saved.",
-    )
-    parser.add_argument(
-        "--seed",
-        type=int,
-        default=0,
-        help="Random seed.",
-    )
-    parser.add_argument(
-        "--device",
-        type=str,
-        default=None,
-        help="Optional device override, for example 'cpu' or 'cuda'.",
-    )
-    return parser.parse_args()
+DATASET_STAGES = {
+    "optuna": run_optuna,
+    "train": run_train,
+    "background": run_background,
+    "batch": run_batch,
+}
 
 
-def main() -> None:
-    args = parse_args()
-    run_eval(
-        config_path=args.config,
-        output_dir=args.output_dir,
-        seed=args.seed,
-        device=args.device,
-    )
+def main():
+    parser = argparse.ArgumentParser(description="Experimento XAI para mantenimiento predictivo")
+    parser.add_argument("-e", "--experiment", required=True,
+                        choices=[*DATASET_STAGES, *EXPLAINERS, "eval"])
+    parser.add_argument("-d", "--dataset", choices=settings.DATASETS,
+                        help="Si no se indica, se usan todos")
+    parser.add_argument("--seed", type=int, default=settings.DEFAULT_SEED)
+    parser.add_argument("--overwrite", action="store_true",
+                        help="Permite sobrescribir ficheros existentes")
+    args = parser.parse_args()
+
+    if args.experiment in EXPLAINERS:
+        set_seed(args.seed)
+        run_explainer(EXPLAINERS[args.experiment])
+
+    elif args.experiment == "eval":
+        set_seed(args.seed)
+        run_eval()
+
+    else:
+        datasets = [args.dataset] if args.dataset else settings.DATASETS
+        for dataset in datasets:
+            print(f"\n===== {args.experiment} | {dataset} =====")
+            set_seed(args.seed)
+            DATASET_STAGES[args.experiment](dataset, args.seed, args.overwrite)
 
 
 if __name__ == "__main__":
