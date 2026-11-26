@@ -272,7 +272,7 @@ class ConfigController:
         y_test = y_test_df.iloc[:, 0]
 
         X_test, y_test = validate_X_y_indexes(X_test, y_test)
-        y_test = normalise_class_labels(y_test)
+        y_true = normalise_class_labels(y_test)
 
         attributions_df = pd.read_csv(ctx_cfg['attributions_path'], index_col=0)
 
@@ -281,10 +281,27 @@ class ConfigController:
 
         attributions = attributions_df.to_numpy(dtype=float)
 
+        target_mode = str(ctx_cfg.get("target", "label"))
+
+        if target_mode == "label":
+            y_eval = y_true
+        elif target_mode == "positive":
+            y_eval = pd.Series(
+                int(ctx_cfg.get("positive_class", 1)),
+                index=y_true.index,
+                dtype="int64",
+                name=y_true.name
+            )
+        else:
+            raise ValueError(
+                f"Unknown target mode {target_mode!r}. "
+                "Supported values are 'label' and 'positive'."
+            )
+
         metric_context = MetricContext(
             model=model,
             X_test=X_test,
-            y_test=y_test,
+            y_test=y_eval,
             observations=observations,
             attributions=attributions,
             device=device

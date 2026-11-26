@@ -1,8 +1,10 @@
 context:
-  device: "cpu"
-  datasets_dir: "experiments/attributions"
+  datasets_dir: "experiments/datasets"
   models_dir: "experiments/models"
   attributions_dir: "experiments/attributions"
+  target: positive
+  positive_class: 1
+  device: "cpu"
 
 metrics:
   - name: Complexity
@@ -68,18 +70,6 @@ metrics:
     params:
       abs: false
       normalise: true
-
-  - name: Completeness
-    params:
-      abs: false
-      normalise: false
-      perturb_baseline: mean
-
-  - name: Completeness
-    params:
-      abs: false
-      normalise: false
-      perturb_baseline: black
 
   - name: NonSensitivity
     params:

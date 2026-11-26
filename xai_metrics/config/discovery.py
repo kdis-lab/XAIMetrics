@@ -100,6 +100,10 @@ def discover_metric_context_configs(ctx_cfg: Mapping[str, Any]) -> List[Dict[str
                         "device": ctx_cfg.get("device"),
                     }
 
+                    for key in ("target", "positive_class"):
+                        if key in ctx_cfg:
+                            context_config[key] = ctx_cfg[key]
+
                     if using_batch_files:
                         context_config["X_batch_path"] = str(X_path)
                         context_config["y_batch_path"] = str(y_path)
