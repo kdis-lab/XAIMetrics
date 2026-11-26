@@ -69,7 +69,7 @@ def tune_model(
         try:
             detector = build_model(trial, model_name, random_state=seed)
             detector.fit(X_fit)
-            return f1_score(y_val, detector.predict(X_val), zero_division=0)
+            return f1_score(y_val, detector.predict(X_val), zero_division=0) # pyright: ignore[reportReturnType]
         except (RuntimeWarning, ValueError, RuntimeError, np.linalg.LinAlgError) as error:
             print(f"  Trial {trial.number} podado: {error}")
             trial.set_user_attr("error", str(error))

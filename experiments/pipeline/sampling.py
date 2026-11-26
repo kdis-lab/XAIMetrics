@@ -61,4 +61,4 @@ def select_batch(models: Mapping[str, Any], X: pd.DataFrame, y: pd.Series, n_per
             positions.update(pos)
 
     ordered = sorted(positions)
-    return X.iloc[ordered], y.iloc[ordered], summary
+    return X.iloc[ordered], y.iloc[ordered], summary # pyright: ignore
