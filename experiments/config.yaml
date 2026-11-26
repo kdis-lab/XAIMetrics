@@ -1,0 +1,234 @@
+context:
+  device: "cpu"
+  datasets_dir: "experiments/datasets"
+  models_dir: "experiments/models"
+  attributions_dir: "experiments/results/attributions"
+
+metrics:
+  - name: Complexity
+    params:
+      normalise: true
+
+  - name: Sparseness
+    params:
+      normalise: true
+
+  - name: Consistency
+    params:
+      abs: true
+      normalise: true
+
+  - name: FaithfulnessEstimate
+    params:
+      features_in_step: 1
+      abs: false
+      normalise: true
+      perturb_baseline: mean
+
+  - name: Faithfulness
+    params:
+      base_strategy: mean
+
+  - name: MonotonicityCorrelation
+    params:
+      eps: 1e-5
+      nr_samples: 100
+      features_in_step: 1
+      abs: true
+      normalise: true
+      perturb_baseline: mean
+
+  - name: MonotonicityMetric
+    params:
+      base_strategy: mean
+
+  - name: Monotonicity
+    params:
+      features_in_step: 1
+      abs: true
+      normalise: true
+      perturb_baseline: black
+
+  - name: SensitivityN
+    params:
+      n_max_percentage: 1.0
+      features_in_step: 1
+      abs: false
+      normalise: true
+      perturb_baseline: uniform
+
+  - name: Sufficiency
+    params:
+      threshold: 0.6
+      distance_func: seuclidean
+      abs: true
+      normalise: true
+
+  - name: Completeness
+    params:
+      abs: false
+      normalise: true
+
+  - name: Completeness
+    params:
+      abs: false
+      normalise: false
+      perturb_baseline: mean
+
+  - name: Completeness
+    params:
+      abs: false
+      normalise: false
+      perturb_baseline: black
+
+  - name: Completeness
+    params:
+      abs: false
+      normalise: false
+      perturb_baseline: white
+
+  - name: Completeness
+    params:
+      abs: false
+      normalise: false
+      perturb_baseline: uniform
+
+  - name: NonSensitivity
+    params:
+      eps: 1e-5
+      features_in_step: 1
+      abs: true
+      normalise: true
+      perturb_baseline: black
+
+  - name: LocalLipschitzEstimate
+    params:
+      nr_samples: 100
+      abs: false
+      normalise: true
+      perturb_mean: 0.0
+      perturb_std: 0.1
+
+  - name: MaxSensitivity
+    params:
+      nr_samples: 100
+      abs: false
+      normalise: false
+      lower_bound: 0.2
+
+  - name: RelativeInputStability
+    params:
+      nr_samples: 100
+      abs: false
+      normalise: false
+
+  - name: RelativeOutputStability
+    params:
+      nr_samples: 100
+      abs: false
+      normalise: false
+
+  - name: AvgSensitivity
+    params:
+      nr_samples: 100
+      abs: false
+      normalise: false
+      lower_bound: 0.2
+
+  - name: MuFidelity
+    params:
+      nb_samples: 500
+      subset_percent: 0.2
+      baseline_mode: 0.0
+      batch_size: 64
+      activation: null
+      random_state: 42
+
+  - name: Deletion
+    params:
+      baseline_mode: 0.0
+      steps: -1
+      max_percentage_perturbed: 1.0
+      batch_size: 64
+      activation: null
+
+  - name: Insertion
+    params:
+      baseline_mode: 0.0
+      steps: -1
+      max_percentage_perturbed: 1.0
+      batch_size: 64
+      activation: null
+
+  - name: AverageDrop
+    params:
+      batch_size: 64
+      activation: null
+
+  - name: AverageIncrease
+    params:
+      batch_size: 64
+      activation: null
+
+  - name: AverageGain
+    params:
+      batch_size: 64
+      activation: null
+
+  - name: RandomLogit
+    params:
+      batch_size: 64
+      num_classes: 2
+      random_state: 42
+
+  - name: AverageStability
+    params:
+      radius: 0.05
+      nb_samples: 100
+      distance: l2
+      symmetric_noise: true
+      random_state: 42
+
+  - name: ModelRandomization
+    params:
+      batch_size: 32
+      fraction: 1.0
+      reverse: true
+      random_state: 42
+
+
+explainers:
+  - name: LIME
+    params:
+      mode: classification
+      random_state: 42
+      num_samples: 5000
+      labels: [1]
+      distance_metric: euclidean
+
+  - name: SHAP
+    params:
+      mode: classification
+      algorithm: auto
+      max_background_samples: 100
+      output_index: 1
+      random_state: 42
+
+  - name: BreakDown
+    params:
+      mode: classification
+      output_index: 1
+      random_state: 42
+
+  - name: MAPLE
+    params:
+      mode: classification
+      output_index: 1
+      fe_type: rf
+      n_estimators: 200
+      max_features: 0.5
+      min_samples_leaf: 10
+      regularization: 0.001
+      validation_size: 0.2
+      random_state: 42
+      n_jobs: -1

@@ -9,7 +9,7 @@ from torch import Tensor
 from xai_metrics.base import register_explainer, BaseExplainer
 from xai_metrics.base.base_explainer import ExplainerContext
 
-from typing import Any, Mapping, Tuple, Callable
+from typing import Any, Mapping, Tuple, Callable, Sequence
 
 
 class _MAPLEModel:
@@ -331,6 +331,15 @@ class MAPLEExplainer(BaseExplainer):
 
         self._explainers = {}
 
+        self.attribution_type = str(self.params.get("attribution_type", "coefficient"))
+        if self.attribution_type not in {'coefficient', 'contribution'}:
+            raise ValueError(
+                "MAPLE attribution_type must be 'coefficient' or 'contribution', "
+                f"got {self.attribution_type!r}."
+            )
+
+        self.reference = self._resolve_reference(self.params.get("reference", "mean"), background)
+
 
     def _to_numpy(self, inputs: Any) -> np.ndarray:
         """
@@ -357,6 +366,50 @@ class MAPLEExplainer(BaseExplainer):
 
         if values.ndim == 1:
             values = values.reshape(1, -1)
+
+        return values
+
+
+    @staticmethod
+    def _resolve_reference(reference: str | Sequence | float, background: np.ndarray) -> np.ndarray:
+        """
+        Build the reference vector used to turn slopes into contributions.
+
+        Parameters
+        ----------
+        reference : str or sequence of float
+            ``"mean"``, ``"median"``, ``"zero"`` or one value per feature.
+        background : numpy.ndarray
+            Background data, used for ``"mean"`` and ``"median"``.
+
+        Returns
+        -------
+        numpy.ndarray
+            Reference vector with one value per feature.
+
+        Raises
+        ------
+        ValueError
+            If the strategy is unknown or the explicit vector has the wrong
+            length.
+        """
+        num_features = background.shape[1]
+
+        if isinstance(reference, str):
+            if reference == 'mean':
+                return background.mean(axis=0).astype(float)
+            if reference == 'median':
+                return np.median(background, axis=0).astype(float)
+            if reference == 'zero':
+                return np.zeros(num_features, dtype=float)
+            raise ValueError(
+                "MAPLE reference must be 'mean', 'median', 'zero' or a sequence "
+                f"of {num_features} values, got {reference!r}."
+            )
+
+        values = np.asarray(reference, dtype=float).reshape(-1)
+        if values.shape[0] != num_features:
+            raise ValueError(f"MAPLE reference has {values.shape[0]} values, expected {num_features}.")
 
         return values
     
@@ -621,6 +674,9 @@ class MAPLEExplainer(BaseExplainer):
             explainer.explain(row)
             for row in X
         ])
+
+        if self.attribution_type == 'contribution':
+            attributions = attributions * (X - self.reference)
 
         if self.params.get("abs", False):
             attributions = np.abs(attributions)
