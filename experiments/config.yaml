@@ -1,8 +1,10 @@
 context:
+  datasets_dir: "prueba/datasets"
+  models_dir: "prueba/models"
+  attributions_dir: "prueba/results/attributions_new_new"
+  target: positive
+  positive_class: 1
   device: "cpu"
-  datasets_dir: "experiments/datasets"
-  models_dir: "experiments/models"
-  attributions_dir: "experiments/results/attributions"
 
 metrics:
   - name: Complexity
@@ -68,30 +70,6 @@ metrics:
     params:
       abs: false
       normalise: true
-
-  - name: Completeness
-    params:
-      abs: false
-      normalise: false
-      perturb_baseline: mean
-
-  - name: Completeness
-    params:
-      abs: false
-      normalise: false
-      perturb_baseline: black
-
-  - name: Completeness
-    params:
-      abs: false
-      normalise: false
-      perturb_baseline: white
-
-  - name: Completeness
-    params:
-      abs: false
-      normalise: false
-      perturb_baseline: uniform
 
   - name: NonSensitivity
     params:
@@ -189,13 +167,6 @@ metrics:
       symmetric_noise: true
       random_state: 42
 
-  - name: ModelRandomization
-    params:
-      batch_size: 32
-      fraction: 1.0
-      reverse: true
-      random_state: 42
-
 
 explainers:
   - name: LIME
@@ -230,5 +201,7 @@ explainers:
       min_samples_leaf: 10
       regularization: 0.001
       validation_size: 0.2
+      attribution_type: contribution
+      reference: mean
       random_state: 42
       n_jobs: -1

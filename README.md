@@ -1,11 +1,11 @@
 # XAI-metrics
 
-A Python library for evaluationa ttribution-based explainability methods in
+A Python library for evaluating attribution-based explainability methods in
 machine learning models. It supports the evaluation and comparison of local XAI
 methods such as LIME and SHAP, producing both aggregated and observation-level
 metric reports.
 
-The package is designed for explanation methods where each attributio value
+The package is designed for explanation methods where each attribution value
 represents the importance of an input feature for a specific observation.
 
 ## Features
@@ -14,7 +14,7 @@ represents the importance of an input feature for a specific observation.
 - Attribution generation through `run_explanation`.
 - Declarative YAML-based configuration.
 - Automatic discovery of registered metrics and explainers.
-- Aggregated and observation-level reprots in CSV and JSON formats.
+- Aggregated and observation-level reports in CSV and JSON formats.
 - Support for PyTorch models and models exposing interfaces such as `predict`
   or `predict_proba`, depending on the metric.
 - Complexity, fidelity, faithfulness, robustness, and sensitivity metrics.
@@ -29,8 +29,8 @@ represents the importance of an input feature for a specific observation.
 Clone the repository and install the project in editable mode:
 
 ```bash
-git clone https://github.com/mayumar/XAI_metrics.git
-cd XAI_metrics
+git clone https://github.com/kdis-lab/XAIMetrics.git
+cd XAIMetrics
 uv sync
 ```
 
@@ -54,7 +54,7 @@ results = run_evaluation(
 
 The returned dictionary contains:
 
-- `contexts`: detailed output for every evaluated contxt.
+- `contexts`: detailed output for every evaluated context.
 - `reports`: aggregated tables grouped by dataset and model.
 - `observation_reports`: metric results for individual observations.
 - `report_paths`: paths of the generated CSV and JSON files.
@@ -77,8 +77,8 @@ results = run_evaluation(
 
 ## Using a manually created context
 
-A `MetricContext` can be created directly when data should not be leaded from
-the paths declared in the configuraiton file:
+A `MetricContext` can be created directly when data should not be loaded from
+the paths declared in the configuration file:
 
 ```python
 import numpy as np
@@ -107,7 +107,7 @@ results = run_evaluation(
 )
 ```
 
-`observations` must contain indices available in `X_test`and `y_test`.
+`observations` must contain indices available in `X_test` and `y_test`.
 Additionally, `attributions` must contain one row for every selected
 observation, in the same order.
 
@@ -164,8 +164,8 @@ context:
 For automatic context discovery, the following structure is recommended:
 
 ```text
-prueba/
-├── data_dir/
+example/
+├── datasests_dir/
 │   └── dataset1_name/
 │       ├── X_test.csv
 │       └── y_test.csv
@@ -185,15 +185,15 @@ prueba/
 Input files must meet the following requirements:
 
 - `X_test`: CSV file with observations as rows and features as columns.
-- `y_test`: target labelsaligned by index with `X_test`.
+- `y_test`: target labels aligned by index with `X_test`.
 - `attributions`: one row per explained observation and one column per input
   feature.
 - Attribution indices must exist in the `X_test` index.
 - The number of attribution rows must match the number of evaluated observations.
 - The model must be compatible with the selected metrics. By default, the library
-  con load `.pkl`, `.pickle`, `.joblib`, `.jl`, `.pt` and `.pth` models.
+  can load `.pkl`, `.pickle`, `.joblib`, `.jl`, `.pt` and `.pth` models.
 
-## Avariable metrics
+## Available metrics
 
 <table>
   <thead>
@@ -443,7 +443,7 @@ cd docs/spinx
 uv run make html
 ```
 
-The generated HTML documentation is avaible at:
+The generated HTML documentation is available at:
 
 ```text
 docs/sphinx/build/html/index.html
