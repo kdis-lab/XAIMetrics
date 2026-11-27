@@ -119,9 +119,9 @@ optionally `explainers` sections.
 ```yaml
 context:
   device: "cpu"
-  datasets_dir: "prueba/data"
-  models_dir: "prueba/results/models"
-  attributions_dir: "prueba/results/attributions"
+  datasets_dir: "experiment/data"
+  models_dir: "experiment/results/models"
+  attributions_dir: "experiment/results/attributions"
 
 metrics:
   - name: Complexity
@@ -153,10 +153,10 @@ context:
   model_name: "IForest"
   xai_method_name: "LIME"
   device: "cpu"
-  model_path: "prueba/results/models/MetroPT3/IForest/MetroPT3_IForest_seed_0.pkl"
-  X_test_path: "prueba/data/MetroPT3/X_test_train_norm.csv"
-  y_test_path: "prueba/data/MetroPT3/y_test_train.csv"
-  attributions_path: "prueba/results/attributions/MetroPT3/IForest/LIME/MetroPT3_IForest_lime_attributions.csv"
+  model_path: "experiment/results/models/MetroPT3/IForest/MetroPT3_IForest_seed_0.pkl"
+  X_test_path: "experiment/datasets/MetroPT3/X_test_train_norm.csv"
+  y_test_path: "experiment/datasets/MetroPT3/y_test_train.csv"
+  attributions_path: "experiment/results/attributions/MetroPT3/IForest/LIME/MetroPT3_IForest_lime_attributions.csv"
 ```
 
 ## Expected data structure
