@@ -153,10 +153,10 @@ context:
   model_name: "IForest"
   xai_method_name: "LIME"
   device: "cpu"
-  model_path: "experiment/results/models/MetroPT3/IForest/MetroPT3_IForest_seed_0.pkl"
-  X_test_path: "experiment/datasets/MetroPT3/X_test_train_norm.csv"
-  y_test_path: "experiment/datasets/MetroPT3/y_test_train.csv"
-  attributions_path: "experiment/results/attributions/MetroPT3/IForest/LIME/MetroPT3_IForest_lime_attributions.csv"
+  model_path: "example/results/models/MetroPT3/IForest/MetroPT3_IForest_seed_0.pkl"
+  X_test_path: "example/datasets/MetroPT3/X_test_train_norm.csv"
+  y_test_path: "example/datasets/MetroPT3/y_test_train.csv"
+  attributions_path: "example/results/attributions/MetroPT3/IForest/LIME/MetroPT3_IForest_lime_attributions.csv"
 ```
 
 ## Expected data structure
