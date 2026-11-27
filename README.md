@@ -119,9 +119,9 @@ optionally `explainers` sections.
 ```yaml
 context:
   device: "cpu"
-  datasets_dir: "experiment/data"
-  models_dir: "experiment/results/models"
-  attributions_dir: "experiment/results/attributions"
+  datasets_dir: "example/data"
+  models_dir: "example/results/models"
+  attributions_dir: "example/results/attributions"
 
 metrics:
   - name: Complexity
