@@ -1,0 +1,3244 @@
+{
+  "report": [
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0682310754167182,
+      "MAPLE": 0.028437558974006346,
+      "SHAP": 0.002294203798685755
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.37417327857443267,
+      "LIME": 0.2226695434589471,
+      "MAPLE": 0.21983666965471846,
+      "SHAP": 0.3509329644697053
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 0.7285714285714285,
+      "MAPLE": 0.8857142857142857,
+      "SHAP": 0.9714285714285714
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.29675361334244493,
+      "LIME": 0.2795030444163923,
+      "MAPLE": 0.3256403613037297,
+      "SHAP": 0.3065214409985963
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.09002685194512618,
+      "LIME": 0.18227544905466564,
+      "MAPLE": 0.03913858988086838,
+      "SHAP": 0.18128500726421912
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.429947699709725,
+      "LIME": 0.40021191650704174,
+      "MAPLE": 0.39808085639374097,
+      "SHAP": 0.4556173763730947
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.06943277310924371,
+      "LIME": 0.35787815126050426,
+      "MAPLE": -0.01931368460342329,
+      "SHAP": 0.049264705882352954
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.2668017596987983,
+      "LIME": -0.07561373590653496,
+      "MAPLE": 0.03262672077819952,
+      "SHAP": 0.06400411084806315
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 5.5285714285714285,
+      "LIME": 5.5285714285714285,
+      "MAPLE": 4.371428571428571,
+      "SHAP": 5.542857142857143
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.5898893689599201,
+      "LIME": 0.231830814425786,
+      "MAPLE": 0.5817691860522007,
+      "SHAP": 0.6432195078476848
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.1432027581048065,
+      "LIME": 0.19449697162157722,
+      "MAPLE": 0.1278326685673424,
+      "SHAP": 0.1438018917239138
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.03887479680956208,
+      "LIME": 0.014015858181353126,
+      "MAPLE": 0.0514233706219654,
+      "SHAP": 0.03560296203442184
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.3,
+      "LIME": 0.21428571428571427,
+      "MAPLE": 0.4142857142857143,
+      "SHAP": 0.3
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.23376983550823285,
+      "LIME": 0.2548026742851909,
+      "MAPLE": 0.2767975689976343,
+      "SHAP": 0.2354131529201605
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.45291984917957256,
+      "LIME": 0.5018996776570139,
+      "MAPLE": 0.15571055426127536,
+      "SHAP": 0.46443911545364663
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.4272999604991754,
+      "LIME": 0.39899585481983524,
+      "MAPLE": 0.38330110877032286,
+      "SHAP": 0.4251666885307606
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.4504081692479778,
+      "LIME": 0.24937625464230279,
+      "MAPLE": -0.255542675418692,
+      "SHAP": -0.4315126050420168
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.594921771255702,
+      "LIME": 0.384715036835486,
+      "MAPLE": 0.31185486174906085,
+      "SHAP": 0.5981108038455429
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 5.7,
+      "LIME": 5.7,
+      "MAPLE": 4.671428571428572,
+      "SHAP": 5.7
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.2827701503907398,
+      "LIME": 0.16993187093993112,
+      "MAPLE": 0.34323572389942325,
+      "SHAP": 0.29882273484320276
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.017183404735156466,
+      "LIME": 0.0745264870779855,
+      "MAPLE": 0.08309838034079543,
+      "SHAP": 0.017183404735156466
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.4669859587081841,
+      "LIME": 0.4134257334866561,
+      "MAPLE": 0.1949909542288099,
+      "SHAP": 0.47607504571122783
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.9428571428571428,
+      "LIME": 0.8,
+      "MAPLE": 0.6571428571428571,
+      "SHAP": 0.9428571428571428
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.11243632267260566,
+      "LIME": 0.1684652854477157,
+      "MAPLE": 0.14901420001112736,
+      "SHAP": 0.11171572154403486
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.5234694370778287,
+      "LIME": 0.5299819352783236,
+      "MAPLE": 0.3561805627828206,
+      "SHAP": 0.5266498894739868
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.34104708952265755,
+      "LIME": 0.28501812752038863,
+      "MAPLE": 0.30452792343738316,
+      "SHAP": 0.3417676907541435
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.4232174993203954,
+      "LIME": 0.020629537008819355,
+      "MAPLE": -0.3273238775247005,
+      "SHAP": -0.4312883420993431
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.8404729303427588,
+      "LIME": 0.5243566944663647,
+      "MAPLE": 0.5611362208384608,
+      "SHAP": 0.8557847016775616
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 7.714285714285714,
+      "LIME": 7.714285714285714,
+      "MAPLE": 7.0285714285714285,
+      "SHAP": 6.714285714285714
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.24305226379083333,
+      "LIME": -0.12026220951997452,
+      "MAPLE": 0.240454563311531,
+      "SHAP": 0.23850151942012057
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.03587046968085425,
+      "SHAP": 0.00020869600453547068
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.5338074846725379,
+      "LIME": 0.7065693598506706,
+      "MAPLE": 0.4379780645349196,
+      "SHAP": 0.6229875743389129
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 0.8571428571428571,
+      "SHAP": 0.9857142857142858
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6915685187399135,
+      "LIME": 0.47001081287798263,
+      "MAPLE": 0.7393691005545254,
+      "SHAP": 0.6088758975799594
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.232322144104399,
+      "LIME": 0.2283181394433258,
+      "MAPLE": 0.14645227978506986,
+      "SHAP": 0.3828068509754467
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6563761871934187,
+      "LIME": 0.7758528736678242,
+      "MAPLE": 0.6071747044899634,
+      "SHAP": 0.6752794062609181
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.00420168067226891,
+      "LIME": 0.21775210084033617,
+      "MAPLE": 0.1550631627877079,
+      "SHAP": -0.13781512605042012
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.15322348088440593,
+      "LIME": -0.08519329238875704,
+      "MAPLE": 0.015397622663794424,
+      "SHAP": 0.20418772887297032
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 5.571428571428571,
+      "LIME": 5.571428571428571,
+      "MAPLE": 7.214285714285714,
+      "SHAP": 5.585714285714285
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.0015754245285036252,
+      "LIME": -0.17145510538391484,
+      "MAPLE": 0.13782561494422835,
+      "SHAP": 0.4936205157769241
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6518589007002967,
+      "LIME": 0.7204079372542245,
+      "MAPLE": 0.402877549720662,
+      "SHAP": 0.6104352806295668
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.01421619770345777,
+      "LIME": 0.00502953485452703,
+      "MAPLE": 0.011488465916149186,
+      "SHAP": 0.03797628019071583
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.18571428571428572,
+      "LIME": 0.1,
+      "MAPLE": 0.4714285714285714,
+      "SHAP": 0.2
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.005473837317125514,
+      "LIME": 0.008562388736175377,
+      "MAPLE": 0.010240121870830426,
+      "SHAP": 0.005461204795945081
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.44244048357419036,
+      "LIME": 0.7202662988689418,
+      "MAPLE": 0.1521502923403074,
+      "SHAP": 0.6793993384020353
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.05171668496993693,
+      "LIME": 0.048947312076697065,
+      "MAPLE": 0.05340032141349421,
+      "SHAP": 0.05185964316078447
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.6900651973479293,
+      "LIME": 0.3261663926543784,
+      "MAPLE": 0.1963861798145542,
+      "SHAP": 0.6630170390781968
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.1495445821671644,
+      "LIME": -0.03316674333506495,
+      "MAPLE": 0.15079833579934177,
+      "SHAP": 0.19856958659961707
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 6.6,
+      "LIME": 6.314285714285714,
+      "MAPLE": 4.685714285714286,
+      "SHAP": 6.057142857142857
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.4804554839704275,
+      "LIME": 0.14804222539523917,
+      "MAPLE": 0.18794070648017402,
+      "SHAP": 0.6383269501277933
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.022391398929591688,
+      "LIME": 0.06185480909688132,
+      "MAPLE": 0.07896410932465057,
+      "SHAP": 0.03185735222484384
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.08685157714145524,
+      "LIME": 0.06838971322535405,
+      "MAPLE": 0.029706380815644348,
+      "SHAP": 0.08503592553149376
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8714285714285714,
+      "LIME": 0.7285714285714285,
+      "MAPLE": 0.5142857142857142,
+      "SHAP": 0.8428571428571429
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.14367910313005208,
+      "LIME": 0.1385574035409118,
+      "MAPLE": 0.16243424199584153,
+      "SHAP": 0.12916916059095315
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.26360435105174584,
+      "LIME": 0.17540438889794682,
+      "MAPLE": -0.11376402200615421,
+      "SHAP": 0.2980308853118277
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.2084665696254047,
+      "LIME": 0.19932307781761185,
+      "MAPLE": 0.19522574160780223,
+      "SHAP": 0.21637133885206294
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.07142857142857142,
+      "MAPLE": 0.1,
+      "SHAP": 0.04285714285714286
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.017471988795518204,
+      "LIME": 0.2683473389355742,
+      "MAPLE": 5.9299493831690576e-05,
+      "SHAP": 0.07328431372549021
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.3118032826944301,
+      "LIME": -0.044619664417404364,
+      "MAPLE": 0.04907566927314126,
+      "SHAP": 0.02117684968042231
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 4.428571428571429,
+      "LIME": 4.557142857142857,
+      "MAPLE": 4.514285714285714,
+      "SHAP": 4.357142857142857
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.6220240227690799,
+      "LIME": 0.3326847624194727,
+      "MAPLE": 0.1869523685182288,
+      "SHAP": 0.45886697887188194
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8114896242107664,
+      "LIME": 0.7952761077455112,
+      "MAPLE": 0.9104413155998502,
+      "SHAP": 0.8577590048313141
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.9285714285714286,
+      "LIME": 0.9285714285714286,
+      "MAPLE": 0.9285714285714286,
+      "SHAP": 0.9285714285714286
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8908289180099201,
+      "LIME": 0.9259731202234267,
+      "MAPLE": 0.8596140731867328,
+      "SHAP": 0.9079474839762005
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.16135782352917413,
+      "LIME": -0.18508560651436,
+      "MAPLE": 0.08242854066328059,
+      "SHAP": -0.03635105951260102
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7045013619301728,
+      "LIME": 0.7290370504904005,
+      "MAPLE": 0.8361717986798256,
+      "SHAP": 0.7683818094641426
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.27119861996430167,
+      "LIME": 0.15429517679974933,
+      "MAPLE": 0.10635240044386163,
+      "SHAP": 0.0692630315404107
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.10847403091028811,
+      "LIME": 0.25256671538555786,
+      "MAPLE": -0.12106528673983054,
+      "SHAP": 0.1506670924221193
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.2285714285714286,
+      "LIME": 1.2714285714285714,
+      "MAPLE": 1.2714285714285714,
+      "SHAP": 1.2571428571428571
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.08580826111547005,
+      "LIME": -0.23074335790398365,
+      "MAPLE": 0.2921112611796066,
+      "SHAP": 0.3877411691429439
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7444746319736754,
+      "LIME": 0.5889237019499498,
+      "MAPLE": 0.9389961991991316,
+      "SHAP": 0.7469335977520262
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8540620006088702,
+      "LIME": 0.8473156533907262,
+      "MAPLE": 0.8571559112519028,
+      "SHAP": 0.8547994165016071
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.5777428240138539,
+      "LIME": 0.2904524527536783,
+      "MAPLE": -0.036502606271492356,
+      "SHAP": 0.604760620965719
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.879220881776846,
+      "LIME": 0.8726355898973286,
+      "MAPLE": 0.8582327313188993,
+      "SHAP": 0.8786421237171304
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.2846938775510205,
+      "LIME": 0.29540816326530617,
+      "MAPLE": 0.1274182982955148,
+      "SHAP": 0.3086734693877552
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": -0.004709570379064862,
+      "LIME": -0.18414086716000566,
+      "MAPLE": -0.24651373905603527,
+      "SHAP": 0.006057242991923418
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.7571428571428571,
+      "LIME": 0.7571428571428571,
+      "MAPLE": 1.6428571428571428,
+      "SHAP": 0.7571428571428571
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.3784645864616054,
+      "LIME": -0.0012834064396843314,
+      "MAPLE": -0.09574280974420246,
+      "SHAP": 0.3062730805105345
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.06102670252855335,
+      "LIME": 0.0522134646241154,
+      "MAPLE": 0.018861036082463607,
+      "SHAP": 0.05555328619001167
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.32713206892034835,
+      "LIME": 0.20618606929201633,
+      "MAPLE": 0.4204627845968519,
+      "SHAP": 0.30389011786984543
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6857142857142857,
+      "LIME": 0.6571428571428571,
+      "MAPLE": 0.8857142857142857,
+      "SHAP": 0.7
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6938015364566628,
+      "LIME": 0.7286044946434547,
+      "MAPLE": 0.6768931523573641,
+      "SHAP": 0.6994498723319599
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.48591110720354486,
+      "LIME": 0.3320592181910537,
+      "MAPLE": 0.08040884928598292,
+      "SHAP": 0.4982392004569332
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6352649946982154,
+      "LIME": 0.600622977990638,
+      "MAPLE": 0.6520718810205556,
+      "SHAP": 0.6296210135960458
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.29893803590613716,
+      "LIME": 0.27388262799867374,
+      "MAPLE": 0.058144796003634626,
+      "SHAP": 0.29740742366123923
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": -0.05580932638713765,
+      "LIME": -0.08670121748826014,
+      "MAPLE": -0.19466359749144616,
+      "SHAP": -0.048617525445729594
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.1285714285714286,
+      "LIME": 1.1285714285714286,
+      "MAPLE": 1.1285714285714286,
+      "SHAP": 1.1285714285714286
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.0225031026610341,
+      "LIME": -0.011557824916949594,
+      "MAPLE": 0.48513609908448674,
+      "SHAP": 0.318052127590388
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8702429490430015,
+      "LIME": 0.6884364675198282,
+      "MAPLE": 0.8827374543462481,
+      "SHAP": 0.80178775872503
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8435201430275124,
+      "LIME": 0.8371269505014834,
+      "MAPLE": 0.8367125420089886,
+      "SHAP": 0.8218286727155958
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.01004629529191075,
+      "LIME": -0.04010646136436722,
+      "MAPLE": 0.04939359130234028,
+      "SHAP": 0.1144011389693546
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7916092051839343,
+      "LIME": 0.8223212511107629,
+      "MAPLE": 0.8178199851695372,
+      "SHAP": 0.8320009377081784
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.17551020408163268,
+      "LIME": 0.14234693877551022,
+      "MAPLE": 0.1969387755102041,
+      "SHAP": -0.04234693877551022
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.0003320495962521573,
+      "LIME": -0.22483559325862318,
+      "MAPLE": -0.17723307630863472,
+      "SHAP": -0.41790171372316837
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0142857142857142,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": -0.16607269435779953,
+      "LIME": -0.09452403170855608,
+      "MAPLE": 0.14478420760758873,
+      "SHAP": 0.4198825578341976
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.10182086042228287,
+      "LIME": 0.010989908767598016,
+      "MAPLE": 0.07858957722783089,
+      "SHAP": 0.1210817643574306
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.04277382783392178,
+      "LIME": 0.17641817010610664,
+      "MAPLE": 0.04618668818979391,
+      "SHAP": 0.06432587893546692
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7428571428571429,
+      "LIME": 0.9571428571428572,
+      "MAPLE": 0.7285714285714285,
+      "SHAP": 0.7142857142857143
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.07005124521837926,
+      "LIME": 0.10314975326768855,
+      "MAPLE": 0.05662437646462831,
+      "SHAP": 0.07215532602235077
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.4260911518812507,
+      "LIME": 0.2994532413367186,
+      "MAPLE": 0.36883662610167256,
+      "SHAP": 0.6743661397945115
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.16597790416078856,
+      "LIME": 0.23405827340439472,
+      "MAPLE": 0.17012716199506592,
+      "SHAP": 0.18571925226121438
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.5571428571428573,
+      "LIME": 0.33112244897959187,
+      "MAPLE": 0.3979591836734695,
+      "SHAP": 0.6188775510204083
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.35804128047369305,
+      "LIME": 0.21956979938456112,
+      "MAPLE": 0.2421059811077074,
+      "SHAP": 0.3926679109963706
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0285714285714285,
+      "LIME": 1.0285714285714285,
+      "MAPLE": 1.0857142857142856,
+      "SHAP": 1.042857142857143
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.5062750889693768,
+      "LIME": -0.011157505511129095,
+      "MAPLE": 0.3372192962801695,
+      "SHAP": 0.7624767516048025
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7850428975054196,
+      "LIME": 0.6852590258632387,
+      "MAPLE": 0.7715500197240285,
+      "SHAP": 0.7615942239761353
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7046821692711389,
+      "LIME": 0.6841652212175064,
+      "MAPLE": 0.6679676338550349,
+      "SHAP": 0.6802830428402985
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.005390024873081597,
+      "LIME": -0.013455501082103645,
+      "MAPLE": 0.15481421560049458,
+      "SHAP": 0.2645676096188946
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6258263616566071,
+      "LIME": 0.6821355512560517,
+      "MAPLE": 0.7152314659559682,
+      "SHAP": 0.7199818192529776
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.32091836734693885,
+      "LIME": 0.01683673469387755,
+      "MAPLE": 0.23520408163265313,
+      "SHAP": 0.07653061224489797
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.12337281984345681,
+      "LIME": 0.056659645730021344,
+      "MAPLE": -0.09859030921183716,
+      "SHAP": 0.005778517854432893
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.2,
+      "LIME": 0.18571428571428572,
+      "MAPLE": 0.18571428571428572,
+      "SHAP": 0.14285714285714285
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.07081685275623431,
+      "LIME": -0.20548316457261967,
+      "MAPLE": 0.29218201608340333,
+      "SHAP": 0.24245042618634866
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7718615993147805,
+      "LIME": 0.8008877549852643,
+      "MAPLE": 0.7437701033694404,
+      "SHAP": 0.7557504290626162
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.5663655366571175,
+      "LIME": 0.594768726998674,
+      "MAPLE": 0.5680518450038063,
+      "SHAP": 0.5824021865702457
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.38707096411782416,
+      "LIME": 0.20800399492788565,
+      "MAPLE": 0.27712243603665315,
+      "SHAP": 0.4649784619417859
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.758318678662181,
+      "LIME": 0.6577978282457306,
+      "MAPLE": 0.7655711704244216,
+      "SHAP": 0.7368745992935839
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.0378066378066378,
+      "LIME": 0.20247984364137678,
+      "MAPLE": -0.18972635711789843,
+      "SHAP": 0.0017669620345950143
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.23034998204255422,
+      "LIME": 0.09502599242671333,
+      "MAPLE": -0.016541360670209847,
+      "SHAP": 0.17296200556693395
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.8571428571428572,
+      "LIME": 4.904761904761905,
+      "MAPLE": 2.119047619047619,
+      "SHAP": 3.5238095238095237
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.7630799705644182,
+      "LIME": 0.3569337251870296,
+      "MAPLE": 0.7598940886175047,
+      "SHAP": 0.7370505340715272
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0019197545147367886
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7821944192761466,
+      "LIME": 0.9385074008078802,
+      "MAPLE": 0.9513706820351737,
+      "SHAP": 0.6497755994399389
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 0.9523809523809523
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7406804156090532,
+      "LIME": 0.6889784900737661,
+      "MAPLE": 0.6914792133229118,
+      "SHAP": 0.7596746087074279
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.08779565350927943,
+      "LIME": 0.3022388339566779,
+      "MAPLE": 0.23186532154313474,
+      "SHAP": -0.2269942454585267
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7424405247327828,
+      "LIME": 0.759094105128731,
+      "MAPLE": 0.7699288388536798,
+      "SHAP": 0.7336478171249231
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.6066378066378066,
+      "LIME": -0.05970177742661182,
+      "MAPLE": -0.5726370035665574,
+      "SHAP": -0.524547280223256
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.7371372621685561,
+      "LIME": 0.1093600340134079,
+      "MAPLE": 0.14397927587307469,
+      "SHAP": 0.7782482943181754
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.047619047619047616,
+      "LIME": 4.0476190476190474,
+      "MAPLE": 1.0476190476190477,
+      "SHAP": 1.7142857142857142
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.9910896724090135,
+      "LIME": 0.5545679651224952,
+      "MAPLE": 0.4533350339583141,
+      "SHAP": 0.4928682024767869
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.9999999815509433,
+      "LIME": 0.8673579352242606,
+      "MAPLE": 0.9999999815509433,
+      "SHAP": 0.9999999815509433
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.40664442499567344,
+      "LIME": 0.41207249629355613,
+      "MAPLE": 0.40810044233554177,
+      "SHAP": 0.406441970040933
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.3825137430767125,
+      "LIME": 0.2570672836941491,
+      "MAPLE": 0.2938849935546757,
+      "SHAP": 0.3610365354054988
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7003454153913827,
+      "LIME": 0.6949446483382157,
+      "MAPLE": 0.7050496567218076,
+      "SHAP": 0.6997263316065073
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": -0.6560998724124159,
+      "LIME": -0.37096353181376607,
+      "MAPLE": -0.4244112326804067,
+      "SHAP": -0.6812231069441308
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.337287763776118,
+      "LIME": 0.2610083831193596,
+      "MAPLE": 0.12913787621430955,
+      "SHAP": 0.31807473499158356
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 3.3333333333333335,
+      "LIME": 6.357142857142857,
+      "MAPLE": 3.7857142857142856,
+      "SHAP": 4.976190476190476
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.7003615744054935,
+      "LIME": 0.24985750531487122,
+      "MAPLE": 0.1308445086224858,
+      "SHAP": 0.696842105567106
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8349536941165016,
+      "LIME": 0.8444910631293342,
+      "MAPLE": 0.860263799627622,
+      "SHAP": 0.8170495345478966
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.7589858414028726,
+      "LIME": 0.7320028838967639,
+      "MAPLE": 0.7746658406663863,
+      "SHAP": 0.7685787848640411
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.5511966483465834,
+      "LIME": 0.16851435862273442,
+      "MAPLE": 0.4197070728976739,
+      "SHAP": 0.6069550608160758
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.8573038643536469,
+      "LIME": 0.8538911329360591,
+      "MAPLE": 0.8330474488747617,
+      "SHAP": 0.857820106994006
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.1939393939393939,
+      "LIME": 0.4427757757275401,
+      "MAPLE": 0.11906707044225454,
+      "SHAP": 0.288010569804907
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.2682523663200658,
+      "LIME": 0.12751906402414567,
+      "MAPLE": 0.22392740384866797,
+      "SHAP": 0.27368366341562206
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.4523809523809523,
+      "LIME": 4.404761904761905,
+      "MAPLE": 1.1666666666666667,
+      "SHAP": 3.119047619047619
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.83110359974624,
+      "LIME": 0.37436964981016574,
+      "MAPLE": 0.5403180061174097,
+      "SHAP": 0.8706691129042257
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.4776006348076321,
+      "LIME": 0.5235566809063866,
+      "MAPLE": 0.5424875204584428,
+      "SHAP": 0.5288923240843273
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 2.1970404716599645e-05,
+      "LIME": 2.2440285131726984e-05,
+      "MAPLE": 2.197212817615461e-05,
+      "SHAP": 2.202736442664877e-05
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.38095238095238093,
+      "LIME": 0.38095238095238093,
+      "MAPLE": 0.35714285714285715,
+      "SHAP": 0.38095238095238093
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.00024371723233448014,
+      "LIME": 0.00026743032527754115,
+      "MAPLE": 0.0005104936505047488,
+      "SHAP": 0.00023773599233876329
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.9289359985583949,
+      "LIME": 0.2049784487910546,
+      "MAPLE": 0.7142781584814271,
+      "SHAP": 0.9472474393976233
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.002017024358834584,
+      "LIME": 0.002048554924962854,
+      "MAPLE": 0.0017777460134209512,
+      "SHAP": 0.0020121768581022694
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.5231587046051546,
+      "LIME": 0.45395523032135426,
+      "MAPLE": 0.5269666754574586,
+      "SHAP": 0.5401862992538577
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.21698660440198755,
+      "LIME": 0.08569091267790478,
+      "MAPLE": 0.0978805553109995,
+      "SHAP": 0.20166445693699053
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 6.785714285714286,
+      "LIME": 5.285714285714286,
+      "MAPLE": 3.380952380952381,
+      "SHAP": 6.380952380952381
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.9960510251669923,
+      "LIME": -0.6773149550875881,
+      "MAPLE": 0.10615029586939358,
+      "SHAP": -0.972851808710972
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.6708707028911227,
+      "LIME": 0.7109584354218983,
+      "MAPLE": 0.6626493363153367,
+      "SHAP": 0.6637538118021828
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 1.0,
+      "LIME": 1.0,
+      "MAPLE": 1.0,
+      "SHAP": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.4663616965436154,
+      "LIME": 0.47823135651027165,
+      "MAPLE": 0.4920989239677077,
+      "SHAP": 0.45170129973973544
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.4537886737977412,
+      "LIME": 0.03658778394330756,
+      "MAPLE": 0.340083208612915,
+      "SHAP": 0.5929366331641107
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "BreakDown": 0.659296899382025,
+      "LIME": 0.6454244376027157,
+      "MAPLE": 0.6322338325370636,
+      "SHAP": 0.6781728776260502
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.0,
+      "LIME": 0.0,
+      "MAPLE": 0.0,
+      "SHAP": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "BreakDown": 0.2793650793650793,
+      "LIME": 0.26084168092624416,
+      "MAPLE": -0.01851823856688828,
+      "SHAP": 0.26917511791593934
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "BreakDown": 0.2419336842029151,
+      "LIME": 0.08549476454227606,
+      "MAPLE": 0.03205102213184505,
+      "SHAP": 0.1796697912581443
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "BreakDown": 0.047619047619047616,
+      "LIME": 4.0476190476190474,
+      "MAPLE": 1.0476190476190477,
+      "SHAP": 1.6666666666666667
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "BreakDown": 0.7832462012635587,
+      "LIME": 0.16116492765141088,
+      "MAPLE": 0.7783906681288691,
+      "SHAP": 0.7910540027261359
+    }
+  ]
+}

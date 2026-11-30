@@ -1,0 +1,5134 @@
+{
+  "report": [
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.028437558974006346
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.21983666965471846
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8857142857142857
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.09979418757364952
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.1791213521814503
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 2.106041590040503
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8222222221777495
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.3256403613037297
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.08649234985786963
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.03913858988086838
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.39808085639374097
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 2.444765643711395
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 2.3198984777972864
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.01931368460342329
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.03262672077819952
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 4.371428571428571
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.7660658070030579
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 0.013587609071455746
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 21484.34887204529
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.3979153822971996
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.615743608174301
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "AutoEncoder",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.1278326685673424
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0514233706219654
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.4142857142857143
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.16174930775125643
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.0572184230228552
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 2.0724897790118844
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.5707936507631678
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.2767975689976343
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.014117424196977993
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.15571055426127536
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.38330110877032286
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 1.666786408999133
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 3.223947569789241
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.255542675418692
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.31185486174906085
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 4.671428571428572
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.9075215982966606
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 0.0002732603687702326
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 66.67381500773381
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.14405102137360948
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.6118553682006528
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "ECOD",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.08309838034079543
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.1949909542288099
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6571428571428571
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.07782752581146944
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 0.8516917605527065
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 2.3482820278388363
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.5948051947388328
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.14901420001112736
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.12474517862031835
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.3561805627828206
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.30452792343738316
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 2.4943803622412566
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.8963309655124927
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.3273238775247005
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.5611362208384608
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 7.0285714285714285
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.8335368283489619
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 0.014560837859454417
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 12728950.001036845
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.11549779313694025
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.515095859739744
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "HBOS",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.5712116177537807
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.03587046968085425
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.4379780645349196
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8571428571428571
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.11726612559918848
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.035638276955125
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.862162447847606
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.5551927437479947
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7393691005545254
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.027755546405387556
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.14645227978506986
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6071747044899634
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 1.8279324702147304
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 3.270568549307831
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.1550631627877079
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.015397622663794424
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 7.214285714285714
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.8783791413398306
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 0.00013737851522037397
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 33902.6594270267
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.08801619436635649
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.688486886968839
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "IForest",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.402877549720662
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.011488465916149186
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.4714285714285714
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.08889628515485624
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 97.46699926802796
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.8159636722659804
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.9440233235434837
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.010240121870830426
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.22986022576963583
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.1521502923403074
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.05340032141349421
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 1.2797193723506521
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 380.6092927451506
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.1963861798145542
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.15079833579934177
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 4.685714285714286
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.19417887551344365
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 0.20116440350555043
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 77062795.67971976
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.05720632174043966
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.680806478377708
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "MCD",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.9231502789565774
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.07897329838430908
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.02970981178805232
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.5142857142857142
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.043606186304440984
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.569771260727501
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 2.103925169089267
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.999999999951985
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.16243458318391013
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.24936740340035912
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.11381064892728034
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.19522680882207985
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 2.428525333206091
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 3.4790604611216427
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 0.12857142857142856
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.00011139359836255128
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.049096335399693644
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 4.357142857142857
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.4977868391188002
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 0.0049813605702360335
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 64670.22685460859
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.16389751588072565
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.6114876564388889
+    },
+    {
+      "dataset_name": "AHU21",
+      "model_name": "VAE",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.9104413155998502
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.9285714285714286
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.06354474766051861
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.4576743897107394
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.4185643196806612
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.796462585014006
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8596140731867328
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.11022996293338162
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.08242854066328059
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8361717986798256
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.365665568222416
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 4.025320612863261
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.10635240044386163
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": -0.12106528673983054
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.2714285714285714
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.7811468775602741
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 17236.3527564032
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 2109236.221656642
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.13922307622302008
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.5188514551631886
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "AutoEncoder",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8447828285339612
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.9389961991991316
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.037502459429653495
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.615592483815174
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.244996578691183
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.7907482993008632
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8571559112519028
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.0827450979251321
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.036502606271492356
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8582327313188993
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.9114570354302787
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 5.721149616178966
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.1274182982955148
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.07142857142857142
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": -0.24651373905603527
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.6428571428571428
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.8333215416344383
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 71.516259486252
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 340566.2403282545
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.0448534837173894
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.5813122305356514
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "ECOD",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.018861036082463607
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.4204627845968519
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8857142857142857
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.04356698228525264
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.2013991286392391
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.4077315782103792
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.48417233558690875
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6768931523573641
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.07992836883818392
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.08040884928598292
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6520718810205556
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.0615119857968063
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 2.8263942519677907
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.058144796003634626
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.02857142857142857
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": -0.19466359749144616
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.1285714285714286
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.8804984732292831
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 28.585372110061716
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 4310.357472999035
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.41222331111452015
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.5241316856504532
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "HBOS",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.5110892885613517
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8827374543462481
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.04717240891158249
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.0669087598131788
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.3538936616269588
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8421768707191487
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8367125420089886
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.1617158937577456
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.04939359130234028
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8178199851695372
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.100004380454339
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 2.517277938883412
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.1969387755102041
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.014285714285714285
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": -0.17723307630863472
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0142857142857142
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.906395958553138
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 5.7305602809179685
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 326.91533592915147
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": -0.03226574267251455
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.5509659762188581
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "IForest",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.814355431919152
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.07858957722783089
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.04618668818979391
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7285714285714285
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.024110675118917634
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 3.3830690615822974
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.429093497666433
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8421768707191487
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.05662437646462831
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.40019987850518596
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.36883662610167256
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.17012716199506592
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 2.4734417648982587
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 11.260015786713778
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.3979591836734695
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.02857142857142857
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.2421059811077074
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0857142857142856
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.5206913284242235
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 1359.5923817214884
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 3689467.0778563633
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.6195473183761685
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.5248171067649848
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "MCD",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8679387043945088
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.771575103700161
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.04945946811976111
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.7909789657100472
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.425212736573778
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8662131518979058
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6679901564009109
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.03116331553624184
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.15380907913266728
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7151081411728673
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 2.4564176741340957
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 4.803554292586583
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.22755102040816336
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.014285714285714285
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": -0.09861751272711204
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 0.15714285714285714
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.6782070653115893
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 1193.4833989237172
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 219929.0470196905
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.1491278795888961
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.5126116983947642
+    },
+    {
+      "dataset_name": "ARAMIS20",
+      "model_name": "VAE",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.871451095537481
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7437701033694404
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.0784609967709652
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.400394338544138
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.4515327540693064
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8234610917336905
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.5680518450038063
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.3768599807942927
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.27712243603665315
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7655711704244216
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 2.733471659488042
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 2.581228259911659
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.18972635711789843
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": -0.016541360670209847
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 2.119047619047619
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.7911353508637078
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 2.701666783304524
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 546918.9661602881
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.8306504245072448
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.6293130063378728
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "AutoEncoder",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8895277170736342
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.9513706820351737
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.13022085412505216
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.4709330767007545
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.4514993281202955
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.544715447141186
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6914792133229118
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.007481657715156417
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.23186532154313474
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7699288388536798
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.2580414241119993
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 5.496100230959679
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.5726370035665574
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.23809523809523808
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.14397927587307469
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0476190476190477
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.8129604084506706
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 1.9522833152726045
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 30664.794412271094
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.2142038724450114
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.6442823340337854
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "ECOD",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.5428571428571429
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.9999999815509433
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.13045290162964235
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.1886349084861403
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.3396069909790305
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.6039488966170931
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.40810044233554177
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.21689931086723455
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.2938849935546757
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7050496567218076
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.0046832337801437
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 2.969751167200054
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.4244112326804067
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.2619047619047619
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.12913787621430955
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 3.7857142857142856
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.9576277784829257
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 1.586741017093212
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 899.3080735325304
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.2761408895415209
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.6812106156542849
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "HBOS",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.6232306818441273
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.860263799627622
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.20854098066687582
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.426905295122992
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.4079589921040667
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.49825783970910176
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.7746658406663863
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.25138417674826197
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.4197070728976739
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.8330474488747617
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.6322912614332674
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 5.115915957493921
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.11906707044225454
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.2619047619047619
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.22392740384866797
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.1666666666666667
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.9607161058274927
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 1.2064724758732719
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 180189.75155507502
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.3548942860214635
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.658007301347049
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "IForest",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.4835642396677337
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.5424875204584428
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 2.197212817615461e-05
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.35714285714285715
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.009417599636626377
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 67066.7790227963
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": -1.0000889005818412e-12
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.9999999999756097
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0005104936505047488
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.08930526165307522
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.7142781584814271
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0017777460134209512
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 3.1143925239270667
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 186140.83440869095
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.5269666754574586
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.0978805553109995
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 3.380952380952381
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.023815252876708715
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 4.755681931864004
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 7990327.742342971
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": -0.5956806096456676
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.8004241297088988
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "MCD",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageDrop",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageGain",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6636605674312228
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageIncrease",
+      "metric_params": {
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 1.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AverageStability",
+      "metric_params": {
+        "radius": 0.05,
+        "nb_samples": 100,
+        "distance": "l2",
+        "symmetric_noise": true,
+        "random_state": 42
+      },
+      "MAPLE": 0.038130209183187345
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "AvgSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 1.3033072222880244
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Completeness",
+      "metric_params": {
+        "abs": false,
+        "normalise": true
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Complexity",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 1.2298108981814533
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Consistency",
+      "metric_params": {
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.907084785111442
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Deletion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.4918325160319606
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Faithfulness",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": -0.46220356770365983
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "FaithfulnessEstimate",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": 0.34170258240299345
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Insertion",
+      "metric_params": {
+        "baseline_mode": 0.0,
+        "steps": -1,
+        "max_percentage_perturbed": 1.0,
+        "batch_size": 64,
+        "activation": null
+      },
+      "MAPLE": 0.6322466160525523
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "LocalLipschitzEstimate",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": true,
+        "perturb_mean": 0.0,
+        "perturb_std": 0.1
+      },
+      "MAPLE": 1.5577670061551996
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "MaxSensitivity",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false,
+        "lower_bound": 0.2
+      },
+      "MAPLE": 2.2195535280067
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Monotonicity",
+      "metric_params": {
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "MonotonicityCorrelation",
+      "metric_params": {
+        "eps": "1e-5",
+        "nr_samples": 100,
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "mean"
+      },
+      "MAPLE": -0.026769361641985494
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "MonotonicityMetric",
+      "metric_params": {
+        "base_strategy": "mean"
+      },
+      "MAPLE": 0.0
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "MuFidelity",
+      "metric_params": {
+        "nb_samples": 500,
+        "subset_percent": 0.2,
+        "baseline_mode": 0.0,
+        "batch_size": 64,
+        "activation": null,
+        "random_state": 42
+      },
+      "MAPLE": 0.0310167824904439
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "NonSensitivity",
+      "metric_params": {
+        "eps": "1e-5",
+        "features_in_step": 1,
+        "abs": true,
+        "normalise": true,
+        "perturb_baseline": "black"
+      },
+      "MAPLE": 1.0952380952380953
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "RandomLogit",
+      "metric_params": {
+        "batch_size": 64,
+        "num_classes": 2,
+        "random_state": 42
+      },
+      "MAPLE": 0.6637452717023303
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "RelativeInputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 1.3023498105347444
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "RelativeOutputStability",
+      "metric_params": {
+        "nr_samples": 100,
+        "abs": false,
+        "normalise": false
+      },
+      "MAPLE": 157866064.14653745
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "SensitivityN",
+      "metric_params": {
+        "n_max_percentage": 1.0,
+        "features_in_step": 1,
+        "abs": false,
+        "normalise": true,
+        "perturb_baseline": "uniform"
+      },
+      "MAPLE": 0.7338081804551176
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Sparseness",
+      "metric_params": {
+        "normalise": true
+      },
+      "MAPLE": 0.6930448289574199
+    },
+    {
+      "dataset_name": "MetroPT3",
+      "model_name": "VAE",
+      "metric": "Sufficiency",
+      "metric_params": {
+        "threshold": 0.6,
+        "distance_func": "seuclidean",
+        "abs": true,
+        "normalise": true
+      },
+      "MAPLE": 0.8956349206349207
+    }
+  ]
+}
