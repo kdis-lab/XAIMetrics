@@ -55,12 +55,20 @@ class RelativeOutputStability(BaseMetric):
             - ``normalise`` : bool, optional
               Whether to normalise the attribution values before computing the
               metric. The default value is ``False``.
+            - ``lower_bound`` : float, optional
+              Lower bound of the uniform-noise perturbation. The default value
+              is ``0.02``.
+            - ``upper_bound`` : float or None, optional
+              Upper bound of the uniform-noise perturbation. If ``None``, Quantus
+              uses ``lower_bound`` as a symmetric bound. The default value is
+              ``0.2``.
 
             If ``None``, an empty dictionary is used.
 
         Notes
         -----
-        Quantus uses uniform-noise perturbations with an upper bound of ``0.2``.
+        Quantus uses uniform-noise perturbations whose bounds are controlled by
+        ``lower_bound`` and ``upper_bound``.
         When normalisation is enabled, the default function is
         ``normalise_by_average_second_moment_estimate``.
 

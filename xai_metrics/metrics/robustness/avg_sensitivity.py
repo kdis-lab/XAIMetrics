@@ -1,4 +1,4 @@
-# xai_metrics/metrics/sensitivity/avg_sensitivity.py
+# xai_metrics/metrics/robustness/avg_sensitivity.py
 import quantus
 import numpy as np
 

@@ -1,4 +1,4 @@
-# xai_metrics\metrics\sensitivity\random_logit.py
+# xai_metrics\metrics\randomisation\model_randomization.py
 import copy
 import numpy as np
 import torch
@@ -12,7 +12,7 @@ from typing import Mapping, Any
 @register_metric
 class ModelRandomization(BaseMetric):
     r"""
-    Model Randomization sensitivity metric.
+    Model Randomization randomisation metric.
 
     This metric evaluates whether an explanation depends on the parameters
     learned by the model. A copy of the original model is created, a fraction

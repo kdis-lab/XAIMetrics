@@ -140,10 +140,25 @@ Soundness
    :members:
    :show-inheritance:
 
+Randomisation
+^^^^^^^^^^^^^
+
+.. automodule:: xai_metrics.metrics.randomisation.model_randomization
+   :members:
+   :show-inheritance:
+
+.. automodule:: xai_metrics.metrics.randomisation.random_logit
+   :members:
+   :show-inheritance:
+
 Robustness
 ^^^^^^^^^^
 
 .. automodule:: xai_metrics.metrics.robustness.average_stability
+   :members:
+   :show-inheritance:
+
+.. automodule:: xai_metrics.metrics.robustness.avg_sensitivity
    :members:
    :show-inheritance:
 
@@ -160,20 +175,5 @@ Robustness
    :show-inheritance:
 
 .. automodule:: xai_metrics.metrics.robustness.relative_output_stability
-   :members:
-   :show-inheritance:
-
-Sensitivity
-^^^^^^^^^^^
-
-.. automodule:: xai_metrics.metrics.sensitivity.avg_sensitivity
-   :members:
-   :show-inheritance:
-
-.. automodule:: xai_metrics.metrics.sensitivity.model_randomization
-   :members:
-   :show-inheritance:
-
-.. automodule:: xai_metrics.metrics.sensitivity.random_logit
    :members:
    :show-inheritance:

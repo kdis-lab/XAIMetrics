@@ -12,6 +12,14 @@ xai\_metrics.metrics.robustness.average\_stability module
    :show-inheritance:
    :undoc-members:
 
+xai\_metrics.metrics.robustness.avg\_sensitivity module
+-------------------------------------------------------
+
+.. automodule:: xai_metrics.metrics.robustness.avg_sensitivity
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
 xai\_metrics.metrics.robustness.local\_lipschitz\_estimate module
 -----------------------------------------------------------------
 

@@ -1,4 +1,4 @@
-# xai_metrics\metrics\sensitivity\random_logit.py
+# xai_metrics\metrics\randomisation\random_logit.py
 import numpy as np
 import torch
 
@@ -12,7 +12,7 @@ _EPS = 1e-8
 @register_metric
 class RandomLogit(BaseMetric):
     r"""
-    Random Logit sensitivity metric.
+    Random Logit randomisation metric.
 
     This metric evaluates whether an explanation depends on the target class for
     which it is computed. For each observation, the original explanation for the

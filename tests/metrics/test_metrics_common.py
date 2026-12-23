@@ -24,22 +24,22 @@ import xai_metrics.metrics.faithfulness.sufficiency as sufficiency_module
 
 from xai_metrics.metrics.robustness import (
     AverageStability,
+    AvgSensitivity,
     LocalLipschitzEstimate,
     MaxSensitivity,
     RelativeInputStability,
     RelativeOutputStability
 )
 import xai_metrics.metrics.robustness.max_sensitivity as max_sensitivity_module
+import xai_metrics.metrics.robustness.avg_sensitivity as avg_sensitivity_module
 import xai_metrics.metrics.robustness.local_lipschitz_estimate as lipschitz_module
 import xai_metrics.metrics.robustness.relative_input_stability as ris_module
 import xai_metrics.metrics.robustness.relative_output_stability as ros_module
 
-from xai_metrics.metrics.sensitivity import (
-    AvgSensitivity,
+from xai_metrics.metrics.randomisation import (
     RandomLogit,
     ModelRandomization
 )
-import xai_metrics.metrics.sensitivity.avg_sensitivity as avg_sensitivity_module
 
 from xai_metrics.metrics.fidelity.completeness import (
     AverageDrop,

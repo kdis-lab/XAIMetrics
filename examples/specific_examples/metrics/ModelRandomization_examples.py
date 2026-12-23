@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 
 from xai_metrics.config import ConfigController
-from xai_metrics.metrics.sensitivity import ModelRandomization
+from xai_metrics.metrics.randomisation import ModelRandomization
 from xai_metrics.runner import run_evaluation
 
 from make_explain_func import make_lime_explain_func

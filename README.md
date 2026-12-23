@@ -285,9 +285,23 @@ Input files must meet the following requirements:
       <td>Minimize</td>
     </tr>
     <tr>
-      <td rowspan="5"><a href="xai_metrics/metrics/robustness">Robustness</a></td>
-      <td rowspan="5">---</td>
+      <td rowspan="2"><a href="xai_metrics/metrics/randomisation">Randomisation</a></td>
+      <td rowspan="2">---</td>
+      <td><a href="xai_metrics/metrics/randomisation/model_randomization.py">ModelRandomization</a></td>
+      <td>Minimize</td>
+    </tr>
+    <tr>
+      <td><a href="xai_metrics/metrics/randomisation/random_logit.py">RandomLogit</a></td>
+      <td>Minimize</td>
+    </tr>
+    <tr>
+      <td rowspan="6"><a href="xai_metrics/metrics/robustness">Robustness</a></td>
+      <td rowspan="6">---</td>
       <td><a href="xai_metrics/metrics/robustness/average_stability.py">AverageStability</a></td>
+      <td>Minimize</td>
+    </tr>
+    <tr>
+      <td><a href="xai_metrics/metrics/robustness/avg_sensitivity.py">AvgSensitivity</a></td>
       <td>Minimize</td>
     </tr>
     <tr>
@@ -304,20 +318,6 @@ Input files must meet the following requirements:
     </tr>
     <tr>
       <td><a href="xai_metrics/metrics/robustness/relative_output_stability.py">RelativeOutputStability</a></td>
-      <td>Minimize</td>
-    </tr>
-    <tr>
-      <td rowspan="3"><a href="xai_metrics/metrics/sensitivity">Sensitivity</a></td>
-      <td rowspan="3">---</td>
-      <td><a href="xai_metrics/metrics/sensitivity/avg_sensitivity.py">AvgSensitivity</a></td>
-      <td>Minimize</td>
-    </tr>
-    <tr>
-      <td><a href="xai_metrics/metrics/sensitivity/model_randomization.py">ModelRandomization</a></td>
-      <td>Minimize</td>
-    </tr>
-    <tr>
-      <td><a href="xai_metrics/metrics/sensitivity/random_logit.py">RandomLogit</a></td>
       <td>Minimize</td>
     </tr>
   </tbody>

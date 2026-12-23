@@ -1,94 +1,12 @@
-# tests/metrics_tests/test_sensitivity_metrics.py
+# tests/metrics_tests/test_randomisation_metrics.py
 import numpy as np
 import torch
 
-from conftest import fake_quantus_metric, assert_common_quantus_inputs
-
 from xai_metrics.base import MetricContext
-from xai_metrics.metrics.sensitivity import (
-    AvgSensitivity,
+from xai_metrics.metrics.randomisation import (
     ModelRandomization,
     RandomLogit
 )
-import xai_metrics.metrics.sensitivity.avg_sensitivity as avg_sensitivity_module
-
-
-def test_avg_sensitivity_expected_values(exp_val_context):
-    def explain_func(model, inputs, targets=None, **kwargs):
-        return 0.3 * (np.asarray(inputs, dtype=np.float32) + 1.0)
-
-    adapted_context = MetricContext(
-        model=exp_val_context.model,
-        X_test=exp_val_context.X_test,
-        y_test=exp_val_context.y_test,
-        observations=exp_val_context.observations,
-        attributions=explain_func(
-            exp_val_context.model,
-            exp_val_context.X_test.to_numpy(dtype=np.float32)
-        )
-    )
-
-    rng_state = np.random.get_state()
-    
-    try:
-        np.random.seed(3)
-        result = AvgSensitivity(
-            adapted_context,
-            explain_func,
-            {
-                "nr_samples": 8,
-                "abs": False,
-                "normalise": False,
-                "lower_bound": 0.01,
-                "upper_bound": 0.02
-            } # pyright: ignore[reportCallIssue]
-        ).run()
-    finally:
-        np.random.set_state(rng_state)
-
-        
-    np.testing.assert_allclose(
-        result,
-        [0.00879588, 0.00953731, 0.00833813],
-        rtol=0.0,
-        atol=1e-6
-    )
-
-
-def test_avg_sensitivity_forwards_explainer_device_and_output(
-    monkeypatch,
-    context,
-    explain_func
-):
-    expected = [0.10, 0.20]
-    fake, calls = fake_quantus_metric(expected)
-    monkeypatch.setattr(avg_sensitivity_module.quantus, "AvgSensitivity", fake)
-
-    result = AvgSensitivity(
-        context,
-        explain_func,
-        {
-            "nr_samples": 3,
-            "abs": False,
-            "normalise": False,
-            "lower_bound": 0.01,
-            "upper_bound": 0.05
-        } # pyright: ignore[reportCallIssue]
-    ).run()
-
-    assert result == expected
-    assert calls['init'] == {
-
-        "nr_samples": 3,
-        "abs": False,
-        "normalise": False,
-        "lower_bound": 0.01,
-        "upper_bound": 0.05
-    }
-    assert_common_quantus_inputs(calls, context)
-    assert calls['call']['explain_func'] is explain_func
-    assert calls['call']['device'] == 'cpu'
-    assert context.model.training is True
 
 
 def test_model_randomization_expected_values(exp_val_context):
