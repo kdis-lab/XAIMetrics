@@ -1,7 +1,7 @@
 context:
-  datasets_dir: "prueba/datasets"
-  models_dir: "prueba/models"
-  attributions_dir: "prueba/results/attributions_new_new"
+  datasets_dir: "experiments/datasets"
+  models_dir: "experiments/models"
+  attributions_dir: "experiments/results/attributions"
   target: positive
   positive_class: 1
   device: "cpu"
@@ -99,12 +99,16 @@ metrics:
       nr_samples: 100
       abs: false
       normalise: false
+      lower_bound: 0.01
+      upper_bound: null
 
   - name: RelativeOutputStability
     params:
       nr_samples: 100
       abs: false
       normalise: false
+      lower_bound: 0.01
+      upper_bound: null
 
   - name: AvgSensitivity
     params:

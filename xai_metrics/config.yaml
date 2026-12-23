@@ -99,12 +99,16 @@ metrics:
       nr_samples: 200
       abs: false
       normalise: false
+      lower_bound: 0.01
+      upper_bound: null
 
   - name: RelativeOutputStability
     params:
       nr_samples: 200
       abs: false
       normalise: false
+      lower_bound: 0.01
+      upper_bound: null
 
   - name: AvgSensitivity
     params:

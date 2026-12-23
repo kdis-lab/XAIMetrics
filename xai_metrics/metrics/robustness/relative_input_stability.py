@@ -123,12 +123,17 @@ class RelativeInputStability(BaseMetric):
             else:
                 attributions = np.abs(attributions)
 
+        lower_bound = float (p.get("lower_bound", 0.02))
+        upper_bound = p.get("upper_bound", 0.2)
+        upper_bound = None if upper_bound is None else float(upper_bound)
+
         ctx.model.eval()
 
         results = quantus.RelativeInputStability(
             nr_samples=nr_samples,
             abs=abs_,
-            normalise=normalise
+            normalise=normalise,
+            perturb_func_kwargs={"lower_bound": lower_bound, "upper_bound": upper_bound}
         )(
             model=ctx.model,
             x_batch=ctx.X_test.loc[ctx.observations].to_numpy(copy=True),
